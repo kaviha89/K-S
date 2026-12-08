@@ -29,7 +29,7 @@ const GUESTS = {
     "table": "11"
   },
   "008": {
-    "name": "Ms. Nayanie Rambukana Arachchi",
+    "name": "Mr. Hiran & Mrs. Nayanie Rambukana Arachchi",
     "table": "11"
   },
   "009": {
@@ -85,7 +85,7 @@ const GUESTS = {
     "table": "12"
   },
   "022": {
-    "name": "Mr. Kalyana Keerthi",
+    "name": "Mr. & Mrs. Kalyana Keerthi",
     "table": "12"
   },
   "023": {
