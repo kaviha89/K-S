@@ -132,6 +132,10 @@ const GUESTS = {
     "name": "Mr. Daminda Prasad",
     "table": "13"
   },
+    "036": {
+    "name": "Mr. Manjula Hewawasam",
+    "table": "13"
+  },
   "037": {
     "name": "Mr. Dinuka Thudugalage",
     "table": "14"
@@ -182,6 +186,10 @@ const GUESTS = {
   },
   "051": {
     "name": "Mr. Madhura Senarathna",
+    "table": "15"
+  },
+   "052": {
+    "name": "Mr. Sunil Navarathna",
     "table": "15"
   },
   "053": {
