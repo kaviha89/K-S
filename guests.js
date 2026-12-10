@@ -17,11 +17,11 @@ const GUESTS = {
     "table": "10"
   },
   "005": {
-    "name": "Miss Dilani Gunawardana",
-    "table": "10"
+    "name": "Miss. Dilani Gunawardana",
+    "table": "11"
   },
   "006": {
-    "name": "Mr. Chandana Gunatillake",
+    "name": "Mr. & Mrs Chandana Gunatillake",
     "table": "10"
   },
   "007": {
@@ -62,7 +62,7 @@ const GUESTS = {
   },
   "016": {
     "name": "Mr. Malika Jayathilaka",
-    "table": "11"
+    "table": "14"
   },
   "017": {
     "name": "Ms. Chamila Amaratunga",
