@@ -259,5 +259,25 @@ const GUESTS = {
   "069": {
     "name": "Waruna Aiyya",
     "table": "1"
-  }
+  },
+ "070": {
+    "name": "Mr. & Mrs. Bandara",
+    "table": "9"
+ },
+ "071": {
+    "name": "Mr. & Mrs. Bandula",
+    "table": "7"
+ }, 
+  "072": {
+    "name": "Mr. Chandana & Mrs. Inoka",
+    "table": "7"
+ },
+  "073": {
+    "name": "Maddu Thatha & Maddu Amma",
+    "table": "4"
+ },
+  "074": {
+    "name": "Nangi & Family",
+    "table": "1"
+ }  
 };
