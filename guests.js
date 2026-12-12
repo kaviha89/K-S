@@ -273,7 +273,7 @@ const GUESTS = {
     "table": "7"
  },
   "073": {
-    "name": "Maddu Thatha & Maddu Amma",
+    "name": "Maddu Thaththa & Maddu Amma",
     "table": "4"
  },
   "074": {
